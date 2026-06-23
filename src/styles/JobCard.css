@@ -1,0 +1,144 @@
+.job-card {
+  background: #1f2937;
+  color: rgba(255, 255, 255, 0.864);
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-8px);
+}
+
+.job-card h2 {
+  color: #1d2bf2;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.company-name {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.job-info {
+  margin: 8px 0;
+  font-size: 1.05rem;
+}
+
+.job-badge {
+  display: inline-block;
+  background: #2563eb;
+  color: rgba(255, 255, 255, 0.778);
+  padding: 8px 15px;
+  border-radius: 25px;
+  margin: 12px 0;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.skill-tag {
+  background: #374151;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.details-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.save-btn {
+  background: #f59e0b;
+  color: white;
+}
+
+.apply-btn {
+  background: #16a34a;
+  color: white;
+}
+
+.button-group button {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.company-name {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+.job-card {
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.job-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 5px;
+
+  background: linear-gradient(
+    90deg,
+    #160be3,
+    #142eef
+  );
+}
+
+.job-card:hover {
+  transform: translateY(-10px);
+}
+.company-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.company-logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  background: white;
+  padding: 8px;
+  border-radius: 12px;
+}
+
+.company-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.job-info {
+  margin: 8px 0;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}

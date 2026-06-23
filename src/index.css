@@ -1,0 +1,196 @@
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7fc;
+  color: #111827;
+}
+
+/* Links */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Buttons */
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Inputs */
+
+input,
+select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 16px;
+}
+
+/* Light Theme */
+
+.light-theme {
+  background-color: #f4f7fc;
+  color: #111827;
+  min-height: 100vh;
+}
+
+/* Dark Theme */
+
+.dark-theme {
+  background-color: #0f172a;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Navbar */
+
+.dark-theme nav {
+  background-color: #1e293b;
+}
+
+.light-theme nav {
+  background-color: #2563eb;
+}
+
+/* Dashboard Cards */
+
+.dark-theme .stat-card {
+  background-color: #1f2937;
+  color: white;
+}
+
+.dark-theme .stat-card h2 {
+  color: #60a5fa;
+}
+
+/* Job Cards */
+
+/* Light Theme Cards */
+
+.light-theme .job-card {
+  background: white;
+  color: #111827;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.light-theme .company-name {
+  color: #111827;
+}
+
+.light-theme .skill-tag {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+/* Dark Theme Cards */
+
+.dark-theme .job-card {
+  background: #1f2937;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.dark-theme .company-name {
+  color: white;
+}
+
+.dark-theme .skill-tag {
+  background: #374151;
+  color: white;
+}
+
+.dark-theme .job-card h2 {
+  color: #60a5fa;
+}
+
+/* Skill Tags */
+
+.dark-theme .skill-tag {
+  background-color: #374151;
+  color: white;
+}
+
+/* Search Fields */
+
+.dark-theme input,
+.dark-theme select {
+  background-color: #374151;
+  color: white;
+  border: 1px solid #4b5563;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 10px;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.auth-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+
+  background: rgb(209, 209, 209);
+  border-radius: 15px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-container button {
+  background: #2563eb;
+  color: white;
+
+  padding: 12px;
+
+  border: none;
+  border-radius: 10px;
+}
+
+.resume-upload {
+  background: rgb(206, 204, 204);
+
+  padding: 25px;
+
+  border-radius: 15px;
+
+  margin: 30px 0;
+
+  text-align: center;
+}
+@media (prefers-color-scheme: dark) {
+  .resume-upload {
+    color: #000000 !important;
+  }
+}
